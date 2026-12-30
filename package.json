@@ -1,6 +1,6 @@
 {
   "name": "magpie-opencode-console-auth",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Community plugin for OpenCode Console and Go: models, usage, prepaid balance and Go renewal in Magpie",
   "type": "module",
   "main": "./opencode.mjs",
